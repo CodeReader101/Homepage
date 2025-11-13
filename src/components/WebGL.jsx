@@ -1,7 +1,9 @@
 "use client";
-import { Canvas, useFrame, useThree } from "@react-three/fiber";
+import { Canvas, extend, useFrame, useThree } from "@react-three/fiber";
 import { OrbitControls } from "@react-three/drei";
 import { Leva } from "leva";
+import * as THREE from "three/webgpu";
+import * as TSL from "three/tsl";
 
 import Glow from "./Glow";
 import ShapeSphere from "./ShapeSphere";
@@ -15,7 +17,7 @@ const WebGL = () => {
         <ShapeSphere />
         <Lights />
         <Glow />
-        {/* <OrbitControls /> */}
+        <OrbitControls />
         <Leva hidden />
         <CameraMotion />
       </Canvas>

@@ -7,9 +7,7 @@ import Container from "./Container";
 import HomePage from "./HomePage";
 
 const Page = () => {
-  const { loadingEnded } = useStore();
-  //   return <HomePage />;
-  return <div>{loadingEnded ? <HomePage /> : <Loading />}</div>;
+  return <HomePage />;
 };
 
 export default Page;

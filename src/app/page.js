@@ -1,18 +1,15 @@
 import React from "react";
 import useStore from "../utils/useStore";
 
-import WebGL from "@/components/WebGL";
-import Container from "@/components/Container";
-import Loading from "@/components/Loading";
 import Page from "@/components/Page";
+import HomePage from "@/components/HomePage";
+import WebGPU from "@/components/WebGPU";
 
 const page = () => {
   return (
     <div>
-      {/* <WebGL />
-      <Container /> */}
-      {/* <Loading /> */}
-      <Page />
+      <WebGPU />
+      {/* <HomePage /> */}
     </div>
   );
 };

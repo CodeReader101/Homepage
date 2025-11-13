@@ -7,8 +7,6 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-import Home from "./Home";
-
 const Container = () => {
   const tl = useRef();
   const scrollContainer = useRef();
@@ -36,7 +34,7 @@ const Container = () => {
 
   return (
     <div ref={scrollContainer} id="scrollContainer">
-      <Home />
+      <div className="h-[800vh] text-white"></div>
     </div>
   );
 };

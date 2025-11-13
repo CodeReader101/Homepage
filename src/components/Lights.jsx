@@ -11,7 +11,7 @@ const Lights = () => {
 
   const { color1, intensity1, color2, intensity2 } = useLevaControls();
 
-  useFrame((state, delta) => {
+  useFrame(() => {
     groupRef.current.rotation.x += 0.008;
     groupRef.current.rotation.z += 0.009;
   });
@@ -22,6 +22,7 @@ const Lights = () => {
         ref={light1}
         intensity={intensity1}
         color={color1}
+        // color={"white"}
         position={[-1, -1, 0]}
       />
       <directionalLight
